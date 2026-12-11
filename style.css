@@ -3073,3 +3073,195 @@ h3 {
   }
 }
 
+.receive-layout {
+  grid-template-columns: 1fr;
+}
+
+.receive-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+}
+
+.fit-grid {
+  grid-template-columns: 1fr;
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+.fit-card {
+  min-height: 0;
+}
+
+.principle-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.principle-card {
+  min-height: 0;
+}
+
+.price-note a,
+.faq-list details p a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.price-note a:focus-visible,
+.faq-list details p a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .receive-list,
+  .principle-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-fields label {
+    font-size: 16px;
+  }
+
+  .enquiry-fields input,
+  .enquiry-fields textarea {
+    min-height: 48px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .timeline.is-enhanced {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    max-width: 1120px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  .roadmap-milestones {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0;
+    padding: 14px 12px;
+    border-radius: 16px;
+    background: #e8f3e5;
+    list-style: none;
+  }
+
+  .roadmap-milestones::before {
+    position: absolute;
+    z-index: 0;
+    top: 45px;
+    right: 10%;
+    left: 10%;
+    height: 2px;
+    background: #b7cfb1;
+    content: "";
+  }
+
+  .roadmap-milestones > li {
+    min-width: 0;
+  }
+
+  .roadmap-step {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    width: 100%;
+    min-height: 184px;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 8px 12px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    text-align: center;
+    cursor: pointer;
+  }
+
+  .roadmap-step-number {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 3px solid #e8f3e5;
+    border-radius: 50%;
+    background: var(--green);
+    color: #fff;
+    font-family: "Outfit", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+  }
+
+  .roadmap-step-days {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .roadmap-step-title {
+    max-width: 190px;
+    color: var(--forest);
+    font-family: "Outfit", sans-serif;
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .roadmap-step-state {
+    display: none;
+    color: #6b4a00;
+    font-size: 12px;
+    font-weight: 800;
+  }
+
+  .roadmap-step[aria-pressed="true"] {
+    border-color: #e0c378;
+    background: rgba(255, 255, 255, 0.8);
+  }
+
+  .roadmap-step[aria-pressed="true"] .roadmap-step-number {
+    border-color: var(--gold);
+    background: var(--gold);
+    color: var(--forest);
+  }
+
+  .roadmap-step[aria-pressed="true"] .roadmap-step-state {
+    display: block;
+  }
+
+  .roadmap-step:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+  }
+
+  .roadmap-panel {
+    padding: 24px 28px;
+    border: 1px solid #d3e3c8;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(3, 48, 33, 0.06);
+  }
+
+  .roadmap-panel[hidden] {
+    display: none;
+  }
+
+  .roadmap-panel .phase-content {
+    padding: 0;
+  }
+
+  .roadmap-panel .phase-content > p:first-child {
+    margin-bottom: 16px;
+  }
+}
+
