@@ -495,12 +495,6 @@
       const formData = new FormData(enquiryForm);
       window.location.href = buildEnquiryDraft(formData, event.submitter?.value);
     });
-
-    enquiryForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const formData = new FormData(enquiryForm);
-      window.location.href = buildEnquiryDraft(formData, event.submitter?.value);
-    });
   </script>
 </body>
 </html>
