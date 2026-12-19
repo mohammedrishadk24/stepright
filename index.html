@@ -323,33 +323,44 @@
       <div class="container talk-card">
         <h2 id="talk-title">Start with a free call</h2>
         <p>Tell us where you’re stuck. On the free first call, you’ll meet your mentor, ask questions and see if StepRight is right for you. There’s no obligation to enrol.</p>
-        <form class="enquiry-form" id="enquiry-form">
-          <div class="enquiry-fields">
-            <label>
-              Your name
-              <input name="name" autocomplete="name" required>
-            </label>
-            <label>
-              Your education <span>(optional)</span>
-              <input name="education">
-            </label>
-            <label>
-              Which roles are you exploring? <span>(optional)</span>
-              <input name="interest" placeholder="I’m not sure yet">
-            </label>
-            <label>
-              Questions or additional details <span>(optional)</span>
-              <textarea name="message" rows="3"></textarea>
-            </label>
-          </div>
+        <div id="enquiry-contact">
           <div class="contact-actions">
-            <button class="button contact-action-whatsapp" type="submit" name="contact-method" value="whatsapp">Send your enquiry on WhatsApp</button>
+            <a class="button contact-action-whatsapp" href="https://wa.me/917019663583">Message us on WhatsApp</a>
             <p class="email-alternative">Prefer email?
-              <button class="contact-action-email" type="submit" name="contact-method" value="email">Email us at hello@stepright.live</button>
+              <a class="contact-action-email" href="mailto:hello@stepright.live">Email us at hello@stepright.live</a>
             </p>
           </div>
-          <p class="talk-note">Your details are added to a draft message. Nothing is sent until you send it.</p>
-        </form>
+          <p class="talk-note">Nothing is sent until you send your message.</p>
+        </div>
+        <template id="enquiry-form-template">
+          <form class="enquiry-form" id="enquiry-form">
+            <div class="enquiry-fields">
+              <label>
+                Your name
+                <input name="name" autocomplete="name" required>
+              </label>
+              <label>
+                Your education <span>(optional)</span>
+                <input name="education">
+              </label>
+              <label>
+                Which roles are you exploring? <span>(optional)</span>
+                <input name="interest" placeholder="I’m not sure yet">
+              </label>
+              <label>
+                Questions or additional details <span>(optional)</span>
+                <textarea name="message" rows="3"></textarea>
+              </label>
+            </div>
+            <div class="contact-actions">
+              <button class="button contact-action-whatsapp" type="submit" name="contact-method" value="whatsapp">Open WhatsApp draft</button>
+              <p class="email-alternative">Prefer email?
+                <button class="contact-action-email" type="submit" name="contact-method" value="email">Email us at hello@stepright.live</button>
+              </p>
+            </div>
+            <p class="talk-note">Your details are added to a draft message. Nothing is sent until you send it.</p>
+          </form>
+        </template>
       </div>
     </section>
   </main>
@@ -370,7 +381,8 @@
   <script>
     const menuToggle = document.querySelector(".menu-toggle");
     const primaryNav = document.querySelector("#primary-nav");
-    const enquiryForm = document.querySelector("#enquiry-form");
+    const enquiryContact = document.querySelector("#enquiry-contact");
+    const enquiryTemplate = document.querySelector("#enquiry-form-template");
     const roadmap = document.querySelector(".timeline");
     const roadmapItems = Array.from(roadmap.children);
     const phaseCards = Array.from(roadmap.querySelectorAll(".phase-card"));
@@ -473,13 +485,15 @@
     syncRoadmapLayout();
 
     function buildEnquiryDraft(formData, method) {
+      const education = String(formData.get("education") || "").trim();
       const roles = String(formData.get("interest") || "").trim();
+      const details = String(formData.get("message") || "").trim();
       const message = [
         "Hi, I’d like to know more about StepRight and the free first call.",
         `Name: ${formData.get("name")}`,
-        `Education: ${formData.get("education") || "Not provided"}`,
+        ...(education ? [`Education: ${education}`] : []),
         ...(roles ? [`Roles I’m exploring: ${roles}`] : []),
-        `Questions or additional details: ${formData.get("message") || "None"}`
+        ...(details ? [`Questions or additional details: ${details}`] : [])
       ].join("\n");
 
       if (method === "email") {
@@ -490,11 +504,13 @@
       return `https://wa.me/917019663583?text=${encodeURIComponent(message)}`;
     }
 
+    const enquiryForm = enquiryTemplate.content.querySelector("#enquiry-form").cloneNode(true);
     enquiryForm.addEventListener("submit", (event) => {
       event.preventDefault();
       const formData = new FormData(enquiryForm);
       window.location.href = buildEnquiryDraft(formData, event.submitter?.value);
     });
+    enquiryContact.replaceChildren(enquiryForm);
   </script>
 </body>
 </html>
