@@ -1,0 +1,10 @@
+# StepRight
+
+> StepRight is a 50-day, one-to-one career mentorship programme for recent graduates and early-career job seekers in India. It helps with finding suitable roles, improving applications and preparing for interviews. Fee: Rs 999 one-time for the 50-day programme. First call is free. StepRight provides mentorship, not placement, and does not guarantee a job, interview, referral or salary.
+
+## Pages
+
+- [Home](https://stepright.live/): What StepRight is, the 50-day plan, what it includes, pricing and common questions.
+- [Programme Terms](https://stepright.live/terms.html): Programme terms, including payment, cancellation and refund terms.
+- [Privacy Notice](https://stepright.live/privacy.html): How StepRight uses personal information.
+- [Cookie Policy](https://stepright.live/cookie-policy.html): What cookies, if any, the site uses and how to control them.
