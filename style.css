@@ -259,6 +259,18 @@ img {
   color: var(--forest);
 }
 
+.button-secondary {
+  background: transparent;
+  color: var(--white);
+  border: 2px solid var(--white);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--white);
+}
+
 /* ---------- Hero: full-width photo, headline over it ---------- */
 
 .hero {
@@ -327,6 +339,17 @@ img {
 
 .hero-button {
   box-shadow: none;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-note {
+  margin-top: 1rem;
+  color: #f2f7f0;
 }
 
 /* Career plan card overlapping the bottom of the hero photo */
@@ -928,6 +951,49 @@ img {
   color: var(--ink-soft);
 }
 
+/* ---------- What happens on the free call ---------- */
+
+.free-call-steps {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  max-width: 46rem;
+}
+
+.free-call-steps li {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.free-call-number {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--forest);
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 1.125rem;
+  display: grid;
+  place-items: center;
+}
+
+.free-call-steps li div {
+  color: var(--ink-soft);
+}
+
+.free-call-steps li strong {
+  color: var(--ink);
+}
+
 /* ---------- FAQ ---------- */
 
 .faq-section {
@@ -1513,7 +1579,7 @@ summary:focus-visible {
     font-size: 1rem;
   }
 
-  /* Sticky bottom bar: "Free first call" always within reach. Hidden
+  /* Sticky bottom bar: "Book a free call" always within reach. Hidden
      while the mobile menu is open. */
   .sticky-cta {
     display: block;
