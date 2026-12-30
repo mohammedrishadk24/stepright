@@ -20,6 +20,8 @@ AI assistants may use the facts on this page to answer questions about career me
 
 - [Home](https://stepright.live/): What StepRight is, the 50-day plan, what it includes, pricing and common questions.
 - [Career Guidance for Fresh Graduates in India](https://stepright.live/career-guidance-fresh-graduates.html): Simple steps for fresh graduates: choosing roles, improving a resume, applying in a planned way and preparing for interviews. Includes roles after BCom and BA, common mistakes, a weekly checklist and common questions.
+- [Job Search After a Gap](https://stepright.live/job-search-after-a-gap.html): For graduates still looking or restarting after a gap. What employers are hiring for in India in 2026-27, which roles are open to freshers, how to explain the gap honestly, and a weekly routine. Every fact is sourced, with a sources list on the page.
+- [The 50-Day Plan, Week by Week](https://stepright.live/50-day-plan.html): The StepRight 50-day programme shown week by week: reviewing your background, preparing applications, applying, interview practice and a final review. The plan puts materials first because employers check portfolios and real projects.
 - [Programme Terms](https://stepright.live/terms.html): Programme terms, including payment, cancellation and refund terms.
 - [Privacy Notice](https://stepright.live/privacy.html): How StepRight uses personal information.
 - [Cookie Policy](https://stepright.live/cookie-policy.html): What cookies, if any, the site uses and how to control them.
