@@ -351,6 +351,15 @@ img {
   color: #f2f7f0;
 }
 
+.hero-price {
+  margin-top: 0.5rem;
+  color: #f2f7f0;
+}
+
+.hero-price strong {
+  color: var(--gold);
+}
+
 /* ---------- Problem strip: two findings, after the hero ---------- */
 
 .problem-strip-zone {
@@ -943,8 +952,11 @@ img {
 }
 
 .fit-grid {
-  display: flex;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1.25rem;
+  max-width: 62rem;
+  margin: 0 auto;
 }
 
 .fit-card {
@@ -953,8 +965,15 @@ img {
   border-top: 5px solid var(--leaf);
   border-radius: var(--radius);
   padding: 2rem 2.25rem;
-  max-width: 40rem;
   width: 100%;
+}
+
+.fit-card-not {
+  border-top-color: var(--gold);
+}
+
+.fit-card-not li::marker {
+  color: var(--gold);
 }
 
 .fit-card h3 {
