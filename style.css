@@ -914,22 +914,20 @@ img {
   padding: 0;
   max-width: 44rem;
   display: grid;
-  gap: 0.25rem;
+  gap: 1rem;
 }
 
 .receive-list li {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.9rem;
-  padding: 1rem 0.5rem;
-  border-bottom: 1px solid var(--line);
+  padding: 1.25rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
   font-size: 1.125rem;
   font-weight: 600;
   color: var(--forest);
-}
-
-.receive-list li:last-child {
-  border-bottom: 0;
 }
 
 .receive-check {
@@ -942,18 +940,13 @@ img {
   font-weight: 800;
   display: grid;
   place-items: center;
-  margin-top: 0.1rem;
 }
 
 @media (min-width: 700px) {
   .receive-list {
     grid-template-columns: 1fr 1fr;
-    column-gap: 2.5rem;
+    gap: 1.25rem;
     max-width: 62rem;
-  }
-
-  .receive-list li:nth-last-child(-n+2) {
-    border-bottom: 0;
   }
 }
 
