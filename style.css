@@ -945,6 +945,18 @@ img {
   margin-top: 0.1rem;
 }
 
+@media (min-width: 700px) {
+  .receive-list {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2.5rem;
+    max-width: 62rem;
+  }
+
+  .receive-list li:nth-last-child(-n+2) {
+    border-bottom: 0;
+  }
+}
+
 /* ---------- Fit ---------- */
 
 .fit-section {
