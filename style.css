@@ -303,8 +303,7 @@ img {
   background: rgba(2, 48, 33, 0.72);
 }
 
-.hero-inner,
-.hero-card-wrap {
+.hero-inner {
   position: relative;
 }
 
@@ -350,84 +349,6 @@ img {
 .hero-note {
   margin-top: 1rem;
   color: #f2f7f0;
-}
-
-/* Career plan card overlapping the bottom of the hero photo */
-.hero-card-wrap {
-  margin-top: 1rem;
-}
-
-.career-card {
-  background: var(--white);
-  color: var(--ink);
-  border-radius: var(--radius);
-  padding: 1.75rem 1.75rem 1.5rem;
-  max-width: 46rem;
-  box-shadow: 0 12px 32px rgba(2, 48, 33, 0.28);
-}
-
-.career-card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-
-.career-card-header h2 {
-  font-size: 1.375rem;
-  margin: 0;
-}
-
-.step-badge {
-  background: var(--forest);
-  color: var(--gold);
-  font-size: 0.875rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  padding: 0.35rem 0.7rem;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-.career-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 1rem;
-}
-
-.career-list li {
-  display: flex;
-  gap: 0.85rem;
-  align-items: flex-start;
-}
-
-.career-icon {
-  flex: none;
-  width: 1.75rem;
-  height: 1.75rem;
-  border-radius: 50%;
-  background: var(--mint);
-  color: var(--leaf-dark);
-  font-weight: 800;
-  display: grid;
-  place-items: center;
-  margin-top: 0.1rem;
-}
-
-.career-list strong {
-  display: block;
-  color: var(--forest);
-  font-size: 1.0625rem;
-}
-
-.career-list small {
-  display: block;
-  color: var(--ink-soft);
-  font-size: 0.9375rem;
-  line-height: 1.5;
 }
 
 /* ---------- Problem strip: two findings, after the hero ---------- */
@@ -1559,10 +1480,6 @@ summary:focus-visible {
     padding-top: 3.5rem;
   }
 
-  .career-card {
-    padding: 1.5rem 1.25rem;
-  }
-
   .phase-content {
     padding-left: 1.25rem;
   }
@@ -1629,18 +1546,6 @@ summary:focus-visible {
     padding: 0.95rem 1.25rem;
     font-size: 1.125rem;
     text-align: center;
-  }
-
-  .hero-card-wrap {
-    margin-top: 1.5rem;
-  }
-
-  .career-card {
-    padding: 1.5rem 1.25rem;
-  }
-
-  .career-list {
-    gap: 1.1rem;
   }
 
   /* Programme: swipeable phase strip, one phase at a time, with a
